@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="text">
+            <p class="score-p">score : <span id="score" class="score-span">00</span></p>
+             <p class="mov-p">Nombre d'essaie restant : <span id="mov" class="mov-span">05</span></p>
+        </div>
+        <div class="btn-grid">
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+            <button class="btn"></button>
+        </div>
+                <div class="overlay hidden">
+               <div class="game-over-box">
+    <h1>💀 Game Over</h1>
+    <p>Plus d’essais disponibles</p>
+    <p>vous avez obtenu <span class="sc-span"></span></p>
+     <div class="btns">
+    <button class=" btn- btn-restart">Restart</button>
+    <button class=" btn- btn-stop">Arrêter</button>
+   </div>
+    
+  </div>
+</div>
+<div id="win" class="overlay hidden">
+  <div class="win-box">
+    <h1>🏆 Victory</h1>
+    <p>GG mec, mémoire de fou 🧠🔥</p>
+      <div>
+    <button id="btn-restart-from-win">Restart</button>
+    <button id="btn-stop-from-win">Arrêter</button>
+   </div>
+   <!-- <div class="btns">
+     <button id="restartWin">Rejouer</button>
+   </div> -->
+  </div>
+</div>
+        <div class="btns-opration">
+            <button class="btn-start btn-operation">start</button>
+            <!-- <button class="btn-restart btn-operation">restart</button> -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
