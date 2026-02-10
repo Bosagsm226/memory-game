@@ -85,13 +85,13 @@ function score() {
 ## 📸 Aperçu
 
 ### Début du jeu
-![Début du jeu](assets/images/game-start.png)
+![Début du jeu](assets/game_start.png)
 
 ### Game Over
-![Game Over](assets/images/game-over.png)
+![Game Over](assets/game_over.png)
 
 ### Victoire 🎉
-![Victoire](assets/images/win-screen.png)
+![Victoire](assets/win-screen.png)
 
 ---
 
